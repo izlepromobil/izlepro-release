@@ -13,29 +13,6 @@ Bu depo, **İzlePro Mobil** (`v2.0.8`) ve **İzlePro Android TV** (`v2.0.7`) uyg
 
 ---
 
-## 🌐 Sistemdeki 19 Aktif İçerik Kaynağı
-
-1. **DramaTR** (`https://dramatr.com`) — Asya mini dizileri & dramalar
-2. **Narto Drama** (`https://narto-drama.com`) — Popüler Asya dramaları & Edge yenileme desteği
-3. **Drama Dizilerim** (`https://dramadizilerim1.com`) — HD mini diziler & Next.js playback çözücü
-4. **LiderDrama** (`https://liderdrama.com`) — Özel mini dizi kanalı & kardeş kaynak kurtarma
-5. **Shortizle** (`https://shortizle.com`) — Türkçe mini diziler (çerez & CSRF korumalı akış çözücü)
-6. **MiniDiziİzle** (`https://minidiziizle.com`) — Kısa diziler & AES-128 HLS Türkçe altyazı desteği
-7. **Dizipal** (`https://dizipal2165.com`) — Trend dizi ve sinema içerikleri (otomatik domain takipçili)
-8. **DiziBox** (`https://www.dizibox.live`) — Güncel yabancı diziler
-9. **Yabancı Dizi** (`https://yabancidizi.fan`) — Yabancı dizi arşivi
-10. **Dizipod** (`https://dizipod.com`) — Yabancı TV serileri
-11. **Hdfilmcehennemi** (`https://www.hdfilmcehennemi.nl`) — 1080p sinema & vizyon filmleri
-12. **FilmMakinesi** (`https://filmmakinesi.to`) — Full HD film arşivi & hızlı CDN
-13. **FullHDFilmİzlesene** (`https://www.fullhdfilmizlesene.now`) — Geniş film kataloğu
-14. **SonAnime** (`https://sonanime.com`) — Full HD anime serileri
-15. **Animecix** (`https://animecix.tv`) — Kapsamlı anime arşivi & OVA
-16. **TrAnimeİzle** (`https://www.tranimeizle.live`) — Türkçe anime TV kanalı
-17. **AnimPow** (`https://animpow.com`) — Hızlı anime akışları
-18. **OpenAnime** (`https://openani.me`) — Açık anime platformu
-19. **YouTube** (`https://www.youtube.com`) — Özel bağımsız yapımlar & video akışları
-20. **Canlı TV & IPTV** — Ulusal, haber, spor, belgesel ve müzik kanalları
-
 ---
 
 ## 📱 Sadece Mobil Tarafındaki Geliştirmeler (v2.0.5)
